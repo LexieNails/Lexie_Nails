@@ -1,121 +1,290 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact &amp; Réservation — Nails by Lexie</title>
-<meta name="description" content="Prenez rendez-vous avec Nails by Lexie à Dieppe, NB — téléphone, courriel et formulaire de contact.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact & Réservation — Nails by Lexie</title>
+
+    <meta name="description"
+          content="Contactez Nails by Lexie à Dieppe, Nouveau-Brunswick, et prenez rendez-vous pour votre prochaine manucure.">
+
+    <meta name="theme-color" content="#faf7f4">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap"
+          rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/pages.css">
 </head>
+
 <body>
 
-<header id="siteHeader">
-  <div class="wrap">
-    <a href="index.html" class="logo">
-      <img src="images/logo.png" alt="Nails by Lexie" class="logo-img">
-    </a>
-    <nav id="siteNav">
-      <ul>
-        <li><a class="navlink" href="index.html">Accueil</a></li>
-        <li><a class="navlink" href="about.html">À propos</a></li>
-        <li><a class="navlink" href="services.html">Services</a></li>
-        <li><a class="navlink" href="gallery.html">Galerie</a></li>
-        <li><a class="navlink active" href="contact.html">Contact</a></li>
-        <li><a href="contact.html" class="btn btn-gold nav-cta">Réserver</a></li>
-      </ul>
-    </nav>
-    <button class="menu-toggle" id="menuToggle" aria-label="Ouvrir le menu">
-      <span></span><span></span><span></span>
-    </button>
-  </div>
-</header>
+    <!-- HEADER PARTAGÉ -->
+    <div id="header-placeholder"></div>
 
-<div class="page-banner">
-  <div class="wrap">
-    <span class="eyebrow">Réservation</span>
-    <h1>Contact</h1>
-    <p>Une question ou prête à réserver ? Écrivez-moi ci-dessous, ou contactez-moi directement.</p>
-  </div>
-</div>
+    <main>
 
-<section class="section alt contact">
-  <div class="wrap">
-    <div>
-      <h2>Prendre rendez-vous</h2>
-      <p class="lead">Je réponds généralement en moins de 24 heures.</p>
+        <!-- HERO -->
+        <section class="contact-hero">
 
-      <form action="https://formspree.io/f/VOTRE_ID" method="POST">
-        <div class="form-row">
-          <div>
-            <label for="name">Nom complet</label>
-            <input type="text" id="name" name="name" placeholder="Votre nom" required>
-          </div>
-          <div>
-            <label for="email">Courriel</label>
-            <input type="email" id="email" name="email" placeholder="vous@courriel.com" required>
-          </div>
-        </div>
-        <div>
-          <label for="service">Service souhaité</label>
-          <input type="text" id="service" name="service" placeholder="Ex. : Manucure gel, Nail art">
-        </div>
-        <div>
-          <label for="message">Message</label>
-          <textarea id="message" name="message" placeholder="Dites-m'en un peu plus sur ce que vous recherchez..."></textarea>
-        </div>
-        <button type="submit" class="btn btn-gold" style="align-self:flex-start; margin-top:8px;">Envoyer</button>
-      </form>
-    </div>
+            <div class="contact-hero-content">
 
-    <div class="info-block">
-      <div class="info-row">
-        <div class="info-label">Téléphone</div>
-        <div class="info-value">(506)3124236</div>
-      </div>
-      <div class="info-row">
-        <div class="info-label">Courriel</div>
-        <div class="info-value">alexismilliardine@gmail.com</div>
-      </div>
-      <div class="info-row">
-        <div class="info-label">Studio</div>
-        <div class="info-value">Dieppe, Nouveau-Brunswick</div>
-      </div>
-      <div class="info-row">
-        <div class="info-label">Horaire</div>
-        <div class="info-value">Mar–Sam, 9h–17h</div>
-      </div>
+                <span class="page-eyebrow">Restons en contact</span>
 
-      <div class="social-links">
-        <a href="#">Instagram</a>
-        <a href="#">Facebook</a>
-        <a href="#">TikTok</a>
-      </div>
+                <h1>
+                    Contact & <em>Réservation</em>
+                </h1>
 
-      <a href="tel:+15065550142" class="btn btn-solid book-cta">Appeler maintenant</a>
-    </div>
-  </div>
-</section>
+                <p>
+                    Une envie de changement, une question ou simplement
+                    l'envie de prendre soin de vous ?
+                    Je serais ravie de vous accueillir.
+                </p>
 
-<footer>
-  <div class="logo">
-    <img src="images/logo.png" alt="Nails by Lexie" class="logo-img">
-  </div>
-  <nav class="fnav">
-    <a href="index.html">Accueil</a>
-    <a href="about.html">À propos</a>
-    <a href="services.html">Services</a>
-    <a href="gallery.html">Galerie</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-  <div class="fsocial">
-    <a href="https://www.instagram.com/millou05?stkn=MWwwOGo1dTZiY3djMA==
-">Instagram</a><a href="https://www.facebook.com/profile.php?id=61594080730252">Facebook</a><a href="#">TikTok</a>
-  </div>
-  <p>&copy; 2026 Nails by Lexie. Tous droits réservés. · Healthy Nails, Happy You.</p>
-</footer>
+            </div>
 
-<script src="js/main.js"></script>
+        </section>
+
+
+        <!-- CONTACT -->
+        <section class="contact-section">
+
+            <div class="wrap">
+
+                <div class="contact-heading">
+
+                    <span class="page-eyebrow">Nails by Lexie</span>
+
+                    <h2>
+                        Votre prochain moment <em>beauté</em>
+                    </h2>
+
+                    <p>
+                        Pour réserver votre prestation, le plus simple
+                        est de prendre rendez-vous directement en ligne.
+                        Vous pouvez également me contacter par téléphone
+                        ou par courriel.
+                    </p>
+
+                </div>
+
+
+                <div class="contact-grid">
+
+                    <!-- RESERVATION -->
+                    <div class="contact-booking-card">
+
+                        <div class="contact-card-icon">♡</div>
+
+                        <span class="page-eyebrow">Réservation en ligne</span>
+
+                        <h3>
+                            Prenez du temps<br>
+                            pour <em>vous.</em>
+                        </h3>
+
+                        <p>
+                            Choisissez votre prestation et trouvez
+                            le moment qui vous convient pour votre
+                            prochain rendez-vous chez Nails by Lexie.
+                        </p>
+
+                        <a href="https://httpslexienailsgithubiolexienailssalonmonstercom.salonmonster.com/"
+                           target="_blank"
+                           rel="noopener noreferrer"
+                           class="btn btn-solid contact-booking-btn">
+
+                            Prendre rendez-vous
+                            <span>↗</span>
+
+                        </a>
+
+                        <span class="booking-note">
+                            Healthy Nails, Happy You.
+                        </span>
+
+                    </div>
+
+
+                    <!-- COORDONNEES -->
+                    <div class="contact-details">
+
+                        <span class="page-eyebrow">Mes coordonnées</span>
+
+                        <h3>
+                            Contactez <em>Lexie</em>
+                        </h3>
+
+
+                        <!-- TELEPHONE -->
+                        <div class="contact-detail-item">
+
+                            <div class="contact-detail-icon">☎</div>
+
+                            <div class="contact-detail-content">
+
+                                <span>Téléphone</span>
+
+                                <a href="tel:+15063124236">
+                                    (506) 312-4236
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- EMAIL -->
+                        <div class="contact-detail-item">
+
+                            <div class="contact-detail-icon">✉</div>
+
+                            <div class="contact-detail-content">
+
+                                <span>Courriel</span>
+
+                                <a href="mailto:alexismilliardine@gmail.com">
+                                    alexismilliardine@gmail.com
+                                </a>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- LOCATION -->
+                        <div class="contact-detail-item">
+
+                            <div class="contact-detail-icon">⌖</div>
+
+                            <div class="contact-detail-content">
+
+                                <span>Studio</span>
+
+                                <p>Dieppe, Nouveau-Brunswick</p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- HOURS -->
+                        <div class="contact-detail-item">
+
+                            <div class="contact-detail-icon">◷</div>
+
+                            <div class="contact-detail-content">
+
+                                <span>Horaire</span>
+
+                                <p>Mardi au samedi : 9 h – 17 h</p>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- APPEL -->
+                        <a href="tel:+15063124236"
+                           class="btn btn-outline contact-call-btn">
+
+                            Appeler maintenant
+                            <span>↗</span>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESEAUX SOCIAUX -->
+        <section class="contact-social-section">
+
+            <div class="wrap">
+
+                <span class="page-eyebrow">Suivez mon univers</span>
+
+                <h2>
+                    Restons <em>connectées</em>
+                </h2>
+
+                <p>
+                    Découvrez mes dernières réalisations,
+                    mes inspirations et les nouveautés du studio.
+                </p>
+
+                <div class="contact-social-links">
+
+                    <a href="https://www.instagram.com/millou05?stkn=MWwwOGo1dTZiY3djMA=="
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Instagram ↗
+                    </a>
+
+                    <a href="https://www.facebook.com/profile.php?id=61594080730252"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        Facebook ↗
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CTA FINAL -->
+        <section class="pages-cta">
+
+            <div class="wrap">
+
+                <span class="page-eyebrow">Un moment rien que pour vous</span>
+
+                <h2>
+                    On se retrouve<br>
+                    bientôt <em>chez Lexie ?</em>
+                </h2>
+
+                <p>
+                    J'ai hâte de prendre soin de vos ongles
+                    et de vous faire vivre un agréable moment.
+                </p>
+
+                <a href="https://httpslexienailsgithubiolexienailssalonmonstercom.salonmonster.com/"
+                   target="_blank"
+                   rel="noopener noreferrer"
+                   class="btn btn-solid">
+
+                    Réserver maintenant
+                    <span>↗</span>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER PARTAGÉ -->
+    <div id="footer-placeholder"></div>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="js/main.js"></script>
+
 </body>
 </html>
