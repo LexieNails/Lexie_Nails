@@ -2328,3 +2328,120 @@ img {
         width: 120px;
     }
 }
+/* ==========================================
+   FOOTER — HOVER DES LIENS
+========================================== */
+
+/* Liens généraux du footer */
+.site-footer a {
+    transition: color 0.3s ease,
+                transform 0.3s ease,
+                opacity 0.3s ease;
+}
+
+/* Liens de navigation */
+.site-footer a:hover {
+    color: var(--gold-dark);
+}
+
+/* Bouton Prendre rendez-vous */
+.site-footer .footer-booking,
+.site-footer a[href*="salonmonster"] {
+    color: var(--gold-dark);
+    font-weight: 600;
+    position: relative;
+    display: inline-block;
+}
+
+.site-footer .footer-booking::after,
+.site-footer a[href*="salonmonster"]::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -4px;
+    width: 0;
+    height: 1px;
+    background: var(--gold-dark);
+    transition: width 0.3s ease;
+}
+
+.site-footer .footer-booking:hover::after,
+.site-footer a[href*="salonmonster"]:hover::after {
+    width: 100%;
+}
+
+/* Réseaux sociaux */
+.site-footer a[href*="instagram"],
+.site-footer a[href*="facebook"],
+.site-footer a[href*="tiktok"] {
+    color: var(--gold-dark)
+    font-weight: 500;
+    display: inline-block;
+}
+
+.site-footer a[href*="instagram"]:hover,
+.site-footer a[href*="facebook"]:hover,
+.site-footer a[href*="tiktok"]:hover {
+    color: var(--gold-dark);
+    transform: translateY(-3px);
+    opacity: 0.85;
+}
+
+/* Accessibilité : clavier */
+.site-footer a:focus-visible {
+    outline: 2px solid var(--gold-dark);
+    outline-offset: 4px;
+}
+
+/* Mobile : pas de déplacement au toucher */
+@media (hover: none) {
+    .site-footer a:hover {
+        transform: none;
+    }
+}
+/* FOOTER CENTRÉ SUR MOBILE UNIQUEMENT */
+@media (max-width: 600px) {
+
+    .footer-top {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-brand,
+    .footer-links,
+    .footer-social {
+        width: 100%;
+        text-align: center;
+        align-items: center;
+    }
+
+    .footer-brand img {
+        display: block;
+        margin: 0 auto 15px;
+    }
+
+    .footer-links ul,
+    .footer-social ul {
+        padding: 0;
+        margin: 0;
+        list-style: none;
+    }
+
+    .footer-links li,
+    .footer-social li {
+        text-align: center;
+        margin-bottom: 12px;
+    }
+
+    .footer-bottom {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 10px;
+    }
+}
