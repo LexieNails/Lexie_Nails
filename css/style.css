@@ -1855,3 +1855,476 @@ button {
     }
 
 }
+
+
+/* =========================================================
+   CORRECTIONS RESPONSIVE — MOBILE / TABLET
+   Ajoutées sans modifier le design desktop existant.
+========================================================= */
+
+html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+img, picture, video, iframe {
+    max-width: 100%;
+}
+
+img {
+    height: auto;
+}
+
+.container, .wrap {
+    width: min(1200px, calc(100% - 40px));
+    max-width: 100%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.header-container {
+    width: min(1200px, calc(100% - 36px));
+}
+
+.site-header {
+    width: 100%;
+}
+
+.menu-toggle {
+    display: none;
+    position: relative;
+    z-index: 1003;
+    width: 46px;
+    height: 46px;
+    padding: 10px;
+    border: 1px solid rgba(163, 131, 89, .35);
+    border-radius: 0;
+    background: transparent;
+    cursor: pointer;
+    flex: 0 0 46px;
+}
+
+.menu-toggle span {
+    display: block;
+    width: 23px;
+    height: 1.5px;
+    margin: 6px auto;
+    background: var(--dark);
+    transition: transform .25s ease, opacity .25s ease;
+}
+
+.hero-image img,
+.intro-image img,
+.service-image img,
+.about-main-photo,
+.about-small-photo,
+.services-feature-image,
+.gallery-item img {
+    max-width: 100%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.intro-image img,
+.service-image img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+.gallery-grid > *,
+.services-grid > *,
+.intro-grid > *,
+.about-story-grid > *,
+.services-feature > *,
+.contact-grid > * {
+    min-width: 0;
+}
+
+.hero-content,
+.hero-container,
+.intro-content,
+.section-heading,
+.pages-cta,
+.contact-hero,
+.gallery-hero-content {
+    min-width: 0;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 900px) {
+    .site-header {
+        padding: 7px 0;
+    }
+
+    .header-container {
+        min-height: 62px;
+    }
+
+    .logo {
+        width: 135px;
+        max-width: calc(100% - 65px);
+    }
+
+    .logo img {
+        width: 100%;
+        height: auto;
+        max-height: 52px;
+        object-fit: contain;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        position: fixed;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: auto;
+        width: min(340px, 86vw);
+        height: 100dvh;
+        max-height: 100dvh;
+        padding: 90px 25px 35px;
+        overflow-y: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 25px;
+        background: var(--cream);
+        box-shadow: -12px 0 35px rgba(48, 40, 36, .13);
+        transform: translateX(105%);
+        visibility: hidden;
+        transition: transform .3s ease, visibility .3s ease;
+        z-index: 1002;
+    }
+
+    .main-nav.open {
+        right: 0;
+        transform: translateX(0);
+        visibility: visible;
+    }
+
+    .main-nav ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+        width: 100%;
+    }
+
+    .main-nav ul li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .main-nav .nav-link {
+        display: inline-block;
+        padding: 9px 5px;
+        font-size: 14px;
+    }
+
+    .header-booking {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 12px;
+        padding: 14px 18px;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .hero {
+        min-height: min(760px, 100svh);
+        height: auto;
+        padding: 135px 0 85px;
+    }
+
+    .hero-container {
+        width: calc(100% - 40px);
+    }
+
+    .hero-content {
+        max-width: 620px;
+    }
+
+    .hero h1 {
+        font-size: clamp(48px, 10vw, 68px);
+        line-height: 1.05;
+    }
+
+    .hero-buttons {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    .hero-buttons .btn {
+        max-width: 100%;
+        white-space: normal;
+    }
+
+    .intro-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .intro-image {
+        width: 100%;
+    }
+
+    .services-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-top {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .about-story-grid,
+    .services-feature,
+    .contact-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .about-visual {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .container, .wrap {
+        width: calc(100% - 32px);
+    }
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .hero {
+        min-height: 680px;
+        min-height: 88svh;
+        padding-top: 120px;
+        padding-bottom: 70px;
+    }
+
+    .hero h1 {
+        font-size: clamp(43px, 12vw, 58px);
+        overflow-wrap: normal;
+    }
+
+    .hero-subtitle {
+        font-size: 10px;
+        letter-spacing: 1.5px;
+    }
+
+    .hero-description {
+        max-width: 100%;
+        font-size: 14px;
+        line-height: 1.7;
+    }
+
+    .hero-buttons {
+        align-items: stretch;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        justify-content: center;
+        padding: 14px 16px;
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .intro-image img {
+        width: 100%;
+        height: auto;
+        aspect-ratio: 4 / 5;
+        object-fit: cover;
+    }
+
+    .services-grid {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .service-image {
+        height: auto;
+        aspect-ratio: 4 / 3;
+    }
+
+    .service-image img {
+        height: 100%;
+    }
+
+    .footer-top {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 28px;
+    }
+
+    .footer-bottom {
+        align-items: center;
+        text-align: center;
+    }
+
+    .about-hero,
+    .services-hero,
+    .contact-hero,
+    .gallery-hero {
+        min-height: 360px;
+        padding: 120px 16px 60px;
+    }
+
+    .about-hero h1,
+    .services-hero h1,
+    .contact-hero h1,
+    .gallery-hero h1 {
+        font-size: clamp(38px, 11vw, 49px);
+        line-height: 1.08;
+        overflow-wrap: anywhere;
+    }
+
+    .about-visual {
+        min-height: 390px;
+    }
+
+    .about-main-photo {
+        width: 100%;
+        height: 360px;
+        object-fit: cover;
+    }
+
+    .about-small-photo {
+        width: 115px;
+        height: 135px;
+        object-fit: cover;
+    }
+
+    .about-photo-caption {
+        max-width: calc(100% - 20px);
+        left: 0;
+    }
+
+    .service-panel {
+        padding: 26px 18px;
+    }
+
+    .service-row {
+        align-items: flex-start;
+        flex-wrap: wrap;
+    }
+
+    .service-info {
+        min-width: 0;
+        flex: 1 1 150px;
+    }
+
+    .service-price {
+        flex: 0 1 auto;
+        max-width: 125px;
+        text-align: right;
+        overflow-wrap: anywhere;
+    }
+
+    .services-feature-image {
+        min-height: 260px;
+        height: 260px;
+    }
+
+    .services-feature-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .contact-booking-card,
+    .contact-details {
+        padding: 30px 20px;
+    }
+
+    .contact-social-links {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .contact-social-links a {
+        text-align: center;
+    }
+
+    .gallery-intro {
+        padding: 55px 0 35px;
+    }
+
+    .gallery-section {
+        padding: 20px 0 65px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px;
+    }
+
+    .gallery-item {
+        width: 100%;
+        aspect-ratio: 3 / 4;
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .gallery-item figcaption {
+        left: 9px;
+        right: 7px;
+        bottom: 9px;
+        font-size: 13px;
+        line-height: 1.2;
+    }
+
+    .gallery-lightbox {
+        padding: 45px 12px 55px;
+    }
+
+    .gallery-lightbox img {
+        max-width: 100%;
+        max-height: 78svh;
+        object-fit: contain;
+    }
+
+    .btn {
+        max-width: 100%;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .pages-cta {
+        padding: 65px 18px;
+    }
+}
+
+@media (max-width: 360px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .logo {
+        width: 120px;
+    }
+}
